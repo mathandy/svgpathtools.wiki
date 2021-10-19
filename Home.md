@@ -1,5 +1,7 @@
 Welcome to the svgpathtools wiki!
 
-Note: anyone with a GitHub account should be able to edit this wiki.
+### Guide for Contributors
+Anyone with a GitHub account should be able to edit this wiki.  If you think you have something worth sharing, please share.  If you want to create a new page, please go for it.
 
-[svgpathtools Tips and Tricks](https://github.com/mathandy/svgpathtools/wiki/Tips-and-Tricks)
+### Content
+* [svgpathtools Tips and Tricks](https://github.com/mathandy/svgpathtools/wiki/Tips-and-Tricks)
